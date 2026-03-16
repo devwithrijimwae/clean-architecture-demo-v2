@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="clean-architecture-demo-v2-app/clean-architecture-demo-v2-app.csproj" />
+  <Project Path="clean-architecture-demo-v2-domain/clean-architecture-demo-v2-domain.csproj" />
+  <Project Path="clean-architecture-demo-v2-frame/clean-architecture-demo-v2-frame.csproj" />
   <Project Path="clean-architecture-demo-v2/clean-architecture-demo-v2.csproj" />
 </Solution>
