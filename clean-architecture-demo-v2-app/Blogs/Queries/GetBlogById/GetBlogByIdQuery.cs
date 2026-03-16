@@ -1,10 +1,12 @@
-﻿using System;
+﻿using clean_architecture_demo_v2_app.Blogs.Queries.GetBlogs;
+using MediatR;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace clean_architecture_demo_v2_app.Queries.GetBlogById
+namespace clean_architecture_demo_v2_app.Blogs.Queries.GetBlogById
 {
     public class GetBlogByIdQuery : IRequest<BlogVm>
     {
